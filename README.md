@@ -625,7 +625,7 @@ PrivyLayer is an attempt to address this challenge through lightweight, develope
 
 - **Developer Portfolio:** https://nithishprogrammer.github.io/Nithish/
 - **GitHub:** https://github.com/NithishProgrammer
-- **PrivyLayer Website:** https://nithish.qzz.io/release
+- **PrivyLayer Website:** https://nithish.qzz.io/
 
 ---
 
