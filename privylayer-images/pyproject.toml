@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "privylayer-images"         # The pip install name (Hyphen)
+version = "1.3.5"               # Start fresh at 1.0.0
+description = "A Zero-Exposure Visual Privacy Buffer for VLMs."
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+authors = [
+    {name = "Nithish"}
+]
+dependencies = [
+    "opencv-python" ,
+    "easyocr" ,
+    "pyahocorasick"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["privyimage"]    # The Python import name (Underscore)
