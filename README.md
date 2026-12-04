@@ -1,6 +1,3 @@
-[![PyPi (PrivyLayer-txt)](https://shields.io)](https://pypi.org/project/privylayer/)
-[![PyPi (PrivyLayer-images)](https://shields.io)](https://pypi.org/project/privylayer-images/)
-
 🔐 PrivyLayer / PrivyLayer-Images
 
 ### Privacy Infrastructure for AI Systems — Protect Sensitive Data Before It Reaches the LLM.
