@@ -1,4 +1,7 @@
-# 🔐 PrivyLayer / PrivyLayer-Images
+[![PyPi (PrivyLayer-txt)](https://shields.io)](https://pypi.org/project/privylayer/)
+[![PyPi (PrivyLayer-images)](https://shields.io)](https://pypi.org/project/privylayer-images/)
+
+🔐 PrivyLayer / PrivyLayer-Images
 
 ### Privacy Infrastructure for AI Systems — Protect Sensitive Data Before It Reaches the LLM.
 
@@ -624,7 +627,6 @@ The project explores an important challenge in modern AI development:
 PrivyLayer is an attempt to address this challenge through lightweight, developer-friendly privacy infrastructure.
 
 - **Developer Portfolio:** https://nithishprogrammer.github.io/Nithish/
-- **GitHub:** https://github.com/NithishProgrammer
 - **PrivyLayer Website:** https://nithish.qzz.io/
 
 ---
